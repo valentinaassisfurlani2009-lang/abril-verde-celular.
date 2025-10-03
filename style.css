@@ -1,0 +1,159 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo */
+body {
+  font-family: "Garamond", serif;
+  background: url("testefundo.jpg") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 10px;
+}
+
+/* LOGIN */
+.login-box {
+  background: rgba(0, 40, 18, 0.9);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 90%;
+  max-width: 320px;
+  box-shadow: 0 0 25px rgba(0, 255, 150, 0.4);
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #0bd30b;
+  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.6);
+  font-size: 26px;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #003121, #024d34);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.login-box button:hover {
+  background: linear-gradient(90deg, #00461f, #023a27);
+}
+
+.error {
+  color: #ff4c4c;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* PERSONAGENS */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.personagens {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.personagem {
+  flex: 1 1 90%;
+  max-width: 300px;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+}
+
+audio {
+  width: 100%;
+}
+
+/* HISTÓRIA */
+.caixa {
+  width: 100%;
+  max-width: 700px;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.trecho {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.imagem {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+/* TEXTOS */
+p {
+  color: whitesmoke;
+  font-size: 18px;
+  text-align: center;
+  margin: 10px 0;
+}
+
+h1, h2, h3 {
+  color: whitesmoke;
+  text-align: center;
+  margin: 8px 0;
+}
+
+/* BOTÕES */
+button {
+  margin: 8px;
+  padding: 12px;
+  width: 100%;
+  max-width: 250px;
+  border-radius: 8px;
+  background-color: #003d29;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .login-box h2 {
+    font-size: 22px;
+  }
+  p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-box {
+    padding: 15px;
+  }
+  button {
+    font-size: 14px;
+  }
+}
+

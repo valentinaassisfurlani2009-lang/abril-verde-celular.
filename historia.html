@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>História Interativa</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div class="caixa">
+    
+
+    <!-- INTRODUÇÃO -->
+    <div class="trecho" id="intro">
+      <h1>História Interativa - Abril Verde</h1>
+      <img src="carlos.jpg" alt="Carlos" class="imagem">
+        <br>
+      <p>Era uma terça-feira de manhã, e Carlos chegou cedo como sempre. A fábrica estava agitada — um
+        grande pedido havia sido adiantado e o tempo para entrega era curto...</p>
+      <p>O gerente técnico se aproxima: "Carlos, precisamos que você revise o painel elétrico da Linha 7. Um dos
+        sensores está falhando." Carlos responde: “A Linha 7? Não deveria estar desligada para esse tipo de manutenção…”
+      </p>
+      <p>O gerente, apressado, diz: “Temos pouco tempo. Dá uma olhada lá agora. Confio em você.” Carlos respira fundo...
+      </p>
+      
+      <h3>Escolha 1:</h3>
+      <button onclick="mostrar('ram1')" class="button">Pedir desligamento formal</button>
+      <button onclick="mostrar('ram2')"class="button">Aceitar e ir direto</button>
+    </div>
+
+    <!-- RAMIFICAÇÃO 1 -->
+    <div class="trecho" id="ram1" style="display:none;">
+       <img src="2.jpg" alt="Carlos" class="imagem">
+        <br>
+      <p>"A Precaução": Carlos exige o desligamento. Perde 30 minutos esperando autorização, mas ao
+        abrir o painel encontra um fio derretido quase gerando arco voltaico. Evita um acidente grave.</p>
+      <button onclick="mostrar('escolha2')">Continuar</button>
+
+     
+    </div>
+
+    <!-- RAMIFICAÇÃO 2 -->
+    <div class="trecho" id="ram2" style="display:none;">
+      <img src="3.jpg" alt="Carlos" class="imagem">
+        <br>
+      <p>"Choque de Realidade": Carlos abre o painel com a linha energizada. Um clarão: arco elétrico
+        de 5.000 graus. Ele escapa, mas com queimaduras.</p>
+      <button onclick="mostrar('escolha2')"> Continuar</button>
+    </div>
+
+    <!-- ESCOLHA 2 -->
+    <div class="trecho" id="escolha2" style="display:none;">
+      <img src="4.jpg" alt="Carlos" class="imagem">
+        <br>
+      <p>Após o susto, Carlos vê um estagiário limpando a prensa com a máquina ligada.</p>
+      <button onclick="mostrar('ram3')">Interromper e orientar</button>
+      <button onclick="mostrar('ram4')">Ignorar</button>
+    </div>
+
+    <!-- RAMIFICAÇÃO 3 -->
+    <div class="trecho" id="ram3" style="display:none;">
+      <img src="5.jpg" alt="Carlos" class="imagem">
+        <br>
+      <p>"Mentor de Vidas": Carlos impede o estagiário de se machucar. Dias depois, o mesmo lembra da
+        lição e evita um acidente.</p>
+      <button onclick="mostrar('escolha3')"> Continuar</button>
+    </div>
+
+    <!-- RAMIFICAÇÃO 4 -->
+    <div class="trecho" id="ram4" style="display:none;">
+      <img src="6.jpg" alt="Carlos" class="imagem">
+        <br>
+      <p>  – "O Estalo": No dia seguinte, o estagiário perde dois dedos. Carlos se sente culpado.</p>
+      <button onclick="mostrar('escolha3')"> Continuar</button>
+    </div>
+
+    <!-- ESCOLHA 3 -->
+    <div class="trecho" id="escolha3" style="display:none;">
+    <img src="7.jpg" alt="Carlos" class="imagem">
+        <br>  
+      <p>– Carlos começa a sentir tonturas no trabalho, mas está próximo das férias.</p>
+      <button onclick="mostrar('ram5')">Ir ao ambulatório</button>
+      <button onclick="mostrar('ram6')">Ignorar</button>
+    </div>
+
+    <!-- RAMIFICAÇÃO 5 -->
+    <div class="trecho" id="ram5" style="display:none;">
+    <img src="8.jpg" alt="Carlos" class="imagem">
+        <br> 
+      <p> – "Sinal de Alerta": Descobrem pressão altíssima. Ele é afastado e tratado.</p>
+      <button onclick="mostrar('escolha4')">Continuar</button>
+    </div>
+
+    <!-- RAMIFICAÇÃO 6 -->
+    <div class="trecho" id="ram6" style="display:none;">
+       <img src="8.1.jpg" alt="Carlos" class="imagem">
+        <br> 
+      <p> – "Último Aviso": Carlos desmaia em uma escada, quase caindo de 4 metros. É salvo por um
+        colega.</p>
+      <button onclick="mostrar('escolha4')">Continuar</button>
+    </div>
+
+    <!-- ESCOLHA 4 -->
+    <div class="trecho" id="escolha4" style="display:none;">
+      <img src="9.jpg" alt="Carlos" class="imagem">
+        <br> 
+      <p>– No dia anterior às férias, o gerente pede para revisar a ponte rolante.</p>
+      <button onclick="mostrar('final1')">Recusar e seguir protocolo</button>
+      <button onclick="mostrar('ram8')">Subir sem segurança</button>
+    </div>
+
+    <!-- FINAL 1 -->
+    <div class="trecho" id="final1" style="display:none;">
+      <img src="12.jpg" alt="Carlos" class="imagem">
+        <br> 
+      <p>– "A Vida que Ele Levou pra Casa": Carlos sai de férias em paz, é homenageado na SIPAT, e sua filha
+        escreve: "Meu pai é o herói que salvou vidas".</p>
+      <p>  "Você pode não ver o perigo, mas ele está sempre lá. Não é sorte. É prevenção."</p>
+    <!-- Botão de voltar -->
+  <button id="voltar-btn" onclick="voltarHistoria()">⬅ Voltar ao Início da História</button>
+</div>
+
+
+  <!-- RAMIFICAÇÃO 7 -->
+<div class="trecho" id="ram7" style="display:none;">
+  <img src="10.jpg" alt="Carlos" class="imagem">
+  <br> 
+  <p>Carlos recusa.</p>
+  <p>No dia seguinte, a ponte apresenta falha grave no motor de tração.</p>
+  <p>Um acidente é evitado.</p>
+  <p>Vai para Final 1 (Bom)</p>
+  <button onclick="mostrar('final1')">Ir para Final 1</button>
+</div>
+
+    
+    <!-- RAMIFICAÇÃO 8 -->
+    <div class="trecho" id="ram8" style="display:none;">
+       <img src="11.jpg" alt="Carlos" class="imagem">
+        <br> 
+      <p> – "Último Passo": Carlos sobe sem EPI, escorrega sobre óleo...</p>
+      <button onclick="mostrar('final2')">Foi visto a tempo</button>
+      <button onclick="mostrar('final3')">Estava sozinho</button>
+    </div>
+
+    <!-- FINAL 2 -->
+    <div class="trecho" id="final2" style="display:none;">
+      <img src="13.jpg" alt="Carlos" class="imagem">
+        <br> 
+      <p>"Sobrevivi, mas Não Inteiro": Carlos sofre traumatismo, perde parte da mobilidade e vive com
+        sequelas.</p>
+
+  <!-- Botão de voltar -->
+  <button id="voltar-btn" onclick="voltarHistoria()">⬅ Voltar ao Início da História</button>
+</div>
+
+
+   <!-- FINAL 3 -->
+<div class="trecho" id="final3" style="display:none;">
+  <img src="14.jpg" alt="Carlos" class="imagem">
+  <br> 
+  <p>"A Escada Que Ninguém Viu": Carlos morre na queda. A empresa é investigada. Sua esposa lê a última
+    mensagem: "Te vejo no jantar".</p>
+
+  <!-- Botão de voltar -->
+  <button id="voltar-btn" onclick="voltarHistoria()">⬅ Voltar ao Início da História</button>
+</div>
+
+
+  </div>
+</body>
+
+</html
